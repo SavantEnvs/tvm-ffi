@@ -1,0 +1,9 @@
+project: savantenvs/tvm-ffi
+target: json_graph
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/json_graph/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_json_graph
+    libfuzzer: true
+    timeout: 10
